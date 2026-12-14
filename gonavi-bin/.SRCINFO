@@ -1,6 +1,6 @@
 pkgbase = gonavi-bin
 	pkgdesc = A Modern Lightweight Database Client built with Wails (Go) and React
-	pkgver = 1.2.6
+	pkgver = 1.2.7
 	pkgrel = 1
 	url = https://github.com/Syngnat/GoNavi
 	arch = x86_64
@@ -9,9 +9,9 @@ pkgbase = gonavi-bin
 	depends = webkit2gtk-4.1
 	provides = gonavi
 	conflicts = gonavi
-	source = https://github.com/Syngnat/GoNavi/releases/download/v1.2.6/GoNavi-1.2.6-Linux-Amd64-WebKit41.tar.gz
+	source = https://github.com/Syngnat/GoNavi/releases/download/v1.2.7/GoNavi-1.2.7-Linux-Amd64-WebKit41.tar.gz
 	source = gonavi.svg::https://cdn.jsdelivr.net/gh/Syngnat/GoNavi@dev/logo.svg
-	sha256sums = c7722365dc93fc9a1bfe6f2936235e1a054a73dd8e5959c398e6616c431dd021
+	sha256sums = 531897eebeddadbcaac4ec29d0a567116f8243665582c363ebe4dd4880ac28c0
 	sha256sums = e3a90ddc5ebd2e43239206308f13452ea59c6bc89aa461a61c3c1d84d856d04d
 
 pkgname = gonavi-bin
